@@ -1,0 +1,46 @@
+﻿; A simple template for assembly programs.
+.386  ; Specify instruction set
+.model flat, stdcall  ; Flat memory model, std. calling convention
+.stack 4096 ; Reserve stack space
+ExitProcess PROTO, dwExitCode: DWORD  ; Exit process prototype
+
+.data ; data segment
+	; define your variables here
+	varA BYTE 2, 2, 3, 1, 7, 5, 0, 8, 9, 2
+	varB BYTE ?, ?, ?, ?, ?, ?, ?, ?, ?, ?
+	varC BYTE 1, 3, 2, 5, 4, 6, 0, 4, 5, 8
+	multiplier BYTE 2
+	divider BYTE 3
+
+
+.code ; code segment
+
+main PROC ; main procedure
+	; write your assembly code here
+	mov esi, 0
+	loop:
+
+	mov bl, [varA + esi]
+	inc bl
+
+	mov al, [varC + esi]
+	mul multiplier
+	inc al
+	mov bh, al
+	
+	mov al, [varA + esi]
+	mov ah, [varC + esi]
+	add al, ah
+	mov ah, 0
+	div divider
+
+	mov [varB + esi], 5 ;sum of (a i+1) + (c i*2+1) + ((a i + c i)/3)
+
+	inc esi
+	cmp esi, 10
+	jl loop
+
+	INVOKE ExitProcess, 0 ; call exit function
+  
+main ENDP ; exit main procedure
+END main  ; stop assembling

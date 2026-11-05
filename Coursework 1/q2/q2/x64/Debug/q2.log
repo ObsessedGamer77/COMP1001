@@ -1,0 +1,10 @@
+﻿  Assembling q2.asm...
+q2.asm(10): error A2008: syntax error : .
+q2.asm(11): error A2008: syntax error : .
+q2.asm(12): error A2008: syntax error : .
+q2.asm(13): error A2008: syntax error : ,
+q2.asm(28): error A2008: syntax error : INVOKE
+q2.asm(31): error A2008: syntax error : main
+q2.asm(31): error A2088: END directive required at end of file
+q2.asm(22): error A2022: instruction operands must be the same size
+C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\BuildCustomizations\masm.targets(70,5): error MSB3721: The command "ml64.exe /c /nologo /Zi /Fo"q2\x64\Debug\q2.obj" /W3 /errorReport:prompt  /Taq2.asm" exited with code 1.

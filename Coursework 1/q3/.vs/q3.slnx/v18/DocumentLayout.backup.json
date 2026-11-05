@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ObsessedGamer77\\Desktop\\Uni\\Coding\\COMP1001\\Coursework 1\\q3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BACBE2C0-4445-44F6-B468-DDDFF9213E65}|q3.vcxproj|C:\\Users\\ObsessedGamer77\\Desktop\\Uni\\Coding\\COMP1001\\Coursework 1\\q3\\q3.asm||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{BACBE2C0-4445-44F6-B468-DDDFF9213E65}|q3.vcxproj|solutionrelative:q3.asm||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "q3.asm",
+              "DocumentMoniker": "C:\\Users\\ObsessedGamer77\\Desktop\\Uni\\Coding\\COMP1001\\Coursework 1\\q3\\q3.asm",
+              "RelativeDocumentMoniker": "q3.asm",
+              "ToolTip": "C:\\Users\\ObsessedGamer77\\Desktop\\Uni\\Coding\\COMP1001\\Coursework 1\\q3\\q3.asm",
+              "RelativeToolTip": "q3.asm",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAACEAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-10-31T00:03:28.618Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
