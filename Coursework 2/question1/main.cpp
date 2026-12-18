@@ -22,17 +22,19 @@ void write_image2(char* filename);
 void openfile(char *filename, FILE** finput);
 int getint(FILE *fp);
 
+void rotate90();
+void resize();
 
 //CRITICAL POINT: images' paths - You need to change these paths
-char IN[] = "C:\\Users\\vboxuser\\source\\repos\\image_processing\\image_processing\\input_images\\a30.pgm";
-char OUT[] = "C:\\Users\\vboxuser\\source\\repos\\image_processing\\image_processing\\output_images\\b30.pgm";
+char IN[] = "C:\\Users\\rywilson\\Documents\\GitHub\\COMP1001\\Coursework 2\\question1\\input_images\\a1.pgm";
+char OUT[] = "C:\\Users\\rywilson\\Documents\\GitHub\\COMP1001\\Coursework 2\\question1\\output_images\\b1.pgm";
 
 //IMAGE DIMENSIONS
-#define M_in 1028 //cols of input image
-#define N_in 1028 //rows of input image
+#define M_in 512 //cols of input image
+#define N_in 512 //rows of input image
 
-#define M_out 1028 //cols of output image
-#define N_out 1028 //rows of output image
+#define M_out 512 //cols of output image
+#define N_out 512 //rows of output image
 
 
 //CRITICAL POINT:these arrays are defined statically. Consider creating these arrays dynamically instead.
@@ -48,12 +50,12 @@ errno_t err;
 int main( ){
 
 	
- read_image(IN);//read image from disc
+ 	read_image(IN);//read image from disc
 
- rotate90();
+ 	rotate90();
+	//resize();
 
-
- write_image2(OUT); //store output image to the disc
+ 	write_image2(OUT); //store output image to the disc
 	
 
     return 0;
@@ -70,12 +72,19 @@ void rotate90()
     for (int y = 0; y < N_in; y++) {
         for (int x = 0; x < M_in; x++) {
 
-            output_image[y * M_in + x] = input_image[y * M_in + x];
+            output_image[x * N_in + (N_in -y -1)] = input_image[y * M_in + x];
         }
     }
 }
 
+// void resize()
+// {
+// 	for (int y = 0; y < N_in; y+=2) {
+// 		for (int x = 0; x < M_in; x+=2) {
 
+//             output_image[x * M_out + y] = input_image[x * M_in + y];
+// 	}
+// }
 
 
 
